@@ -1,0 +1,13 @@
+
+streamlit
+langchain
+langchain-ollama
+langchain-core
+langgraph
+langgraph-checkpoint-sqlite
+python-dotenv
+streamlit-code-editor
+pydantic
+pytest
+playwright
+pytest-playwright
