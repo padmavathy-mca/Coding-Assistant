@@ -1,7 +1,7 @@
 
 # DevPilot AI
 
-An AI-powered multilingual coding assistant built with Streamlit and Gemini.
+An AI-powered multilingual coding assistant built with Streamlit and Ollama
 
 ## Features
 
@@ -16,18 +16,11 @@ An AI-powered multilingual coding assistant built with Streamlit and Gemini.
 
 - Python
 - Streamlit
-- Google Gemini
+- Ollama
 - LangGraph (planned)
 - Docker Sandbox (planned)
 
 ## Setup
-
-Clone the repository:
-
-```bash
-git clone https://github.com/YOUR_USERNAME/polycode-ai.git
-cd polycode-ai
-```
 
 Create virtual environment:
 
@@ -45,8 +38,8 @@ pip install -r requirements.txt
 Create `.env`:
 
 ```env
-GEMINI_API_KEY=your_api_key
-GEMINI_MODEL=gemini-2.5-flash
+OLLAMA_BASE_URL=http://localhost:11434
+OLLAMA_MODEL=qwen2.5-coder:1.5b
 ```
 
 Run:
