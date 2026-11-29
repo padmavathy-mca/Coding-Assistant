@@ -62,6 +62,5 @@ streamlit run app.py
 - Docker code execution sandbox
 - Code diff comparison
 - Automated test generation
-- Debug retry loop
 - Support for more programming languages
 - Code history
