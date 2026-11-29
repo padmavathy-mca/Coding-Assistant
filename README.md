@@ -17,8 +17,7 @@ An AI-powered multilingual coding assistant built with Streamlit and Ollama
 - Python
 - Streamlit
 - Ollama
-- LangGraph (planned)
-- Docker Sandbox (planned)
+- LangGraph
 
 ## Setup
 
